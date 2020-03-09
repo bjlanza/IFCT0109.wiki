@@ -97,6 +97,11 @@ man top
 ```
 Para salir pulsar **q**
 
+Para visualizar un manual en el entorno gráfico
+```console
+yelp man:cat
+```
+
 Si se desea añadir man en diferentes lenguajes podemos consultar el procedimiento descrito en:
 [https://askubuntu.com/questions/1113648/linux-man-pages-in-different-languages](https://askubuntu.com/questions/1113648/linux-man-pages-in-different-languages)
 
@@ -206,6 +211,12 @@ Instalación
 ```console
  sudo apt install tree
 ```
+```console
+ tree -L 1
+```
+
+![tree_info](https://user-images.githubusercontent.com/4384524/76253267-a98e5200-624a-11ea-95d4-182b6f308029.png)
+
 
 ## Comandos relativos a la gestión de la máquina
 
@@ -237,7 +248,7 @@ Muestra información sobre el sistema operativo.
 
 ## Comandos de edición de ficheros y carpetas
 ### mv
-Mueve un fichero de una localización a otra. También sirve para renombrar un fichero
+Mueve un fichero de una localización a otra. También sirve para renombrar un fichero.
 
 ```console
  mv archivoamover /ruta/destino/nombrecopia
