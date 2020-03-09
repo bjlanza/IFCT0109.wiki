@@ -8,7 +8,7 @@ Ejecuta el manual del comando proporcionado como argumento
 ```console
 man top
 ```
-Para salir
+Para salir pulsar **q**
 
 ## Comandos de edición de ficheros y carpetas
 
@@ -44,9 +44,16 @@ Borrar ficheros que se ajusten a un patrón de búsqueda
 
 ### PS
 
+Muestra información de los procesos activos
+
 ```console
  ps -aux
 ```
+
+## Comandos utilidades
+
+### WC (Word Count)
+
 
 ## Otros comandos
 
