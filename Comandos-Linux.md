@@ -209,6 +209,14 @@ Instalación
 
 ## Comandos relativos a la gestión de la máquina
 
+### uname
+
+Muestra información sobre el sistema operativo.
+
+```console
+ sudo uname -a
+```
+
 ### shutdown
 
 ```console
@@ -240,8 +248,21 @@ Mueve un fichero de una localización a otra. También sirve para renombrar un f
 ### rm
 
 ### mkdir
+Crea un directorio con el nombre proporcionado en la ruta especificada.
+
+```console
+ mkdir nombredirectorio
+```
+
+```console
+ mkdir /home/Kali/pruebas/
+```
 
 ### rmdir
+
+```console
+ rmdir nombredirectorio
+```
 
 ### touch
 Crea un fichero con el nombre proporcionado
@@ -282,7 +303,19 @@ Muestra en terminal el objeto proporcionado, normalmente una variable.
 
 ### stat
 
+Muestra información de las estadísticas de un archivo.
+
+```console
+ stat nombre de fichero
+```
+![stats_info](https://user-images.githubusercontent.com/4384524/76252702-8911c800-6249-11ea-87ab-11d9624925b3.png)
+
 ### diff
+Muestra las diferencias entre dos ficheros.
+
+```console
+ diff fichero1 fichero2
+```
 
 ## Comandos de búsqueda
 ### locate
