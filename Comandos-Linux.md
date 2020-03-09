@@ -1,4 +1,41 @@
+# TOC
+- [Comandos terminal Linux (Bash)](#comandos-terminal-linux--bash-)
+  * [Cheatsheets](#cheatsheets)
+  * [Comandos de información](#comandos-de-informaci-n)
+    + [Man (Manual)](#man--manual-)
+    + [Help (Ayuda)](#help--ayuda-)
+  * [Comandos de edición de ficheros y carpetas](#comandos-de-edici-n-de-ficheros-y-carpetas)
+    + [ls (Listar)](#ls--listar-)
+    + [cd (Cambiar Directorio)](#cd--cambiar-directorio-)
+    + [mv (mover)](#mv--mover-)
+    + [cp (copiar)](#cp--copiar-)
+    + [rm (remover - borrar)](#rm--remover---borrar-)
+    + [mkdir (crear directorio)](#mkdir--crear-directorio-)
+    + [rmdir (borrar directorio)](#rmdir--borrar-directorio-)
+    + [touch](#touch)
+  * [Comandos mostrar información](#comandos-mostrar-informaci-n)
+    + [cat](#cat)
+    + [tac](#tac)
+    + [echo](#echo)
+    + [stat](#stat)
+    + [diff](#diff)
+  * [Comandos de búsqueda](#comandos-de-b-squeda)
+    + [Find (Buscar)](#find--buscar-)
+  * [Comandos de rendimiento - gestión de procesos](#comandos-de-rendimiento---gesti-n-de-procesos)
+    + [Top](#top)
+    + [PS](#ps)
+  * [Comandos utilidades](#comandos-utilidades)
+    + [WC (Word Count)](#wc--word-count-)
+  * [Comandos relativos a la gestión de usuarios](#comandos-relativos-a-la-gesti-n-de-usuarios)
+    + [id](#id)
+    + [whoaim](#whoaim)
+    + [useradd](#useradd)
+  * [Otros comandos](#otros-comandos)
+    + [Volcado de datos de terminal](#volcado-de-datos-de-terminal)
+
+
 # Comandos terminal Linux (Bash)
+
 
 ## Cheatsheets
 
