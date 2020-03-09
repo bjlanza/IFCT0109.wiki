@@ -360,9 +360,12 @@ Borrar ficheros que se ajusten a un patrón de búsqueda
 ### whereis
 
 ### apt
+Advance Package Tool - Herramienta avanzada de gestión de paquetes
+Herramienta de gestión de paquetes que utilizan las distribuciones de la familia debian.
 
-Herramienta de gestión de paquetes de la familia
-
+#### update
+#### upgrade
+#### install
 #### purge
 apt purge
 
@@ -419,6 +422,9 @@ Para saber el id de un proceso realiza un ps Aux
 ## Comandos relativos a la gestión de usuarios
 
 ### id
+
+### w
+who. Comando que muestra quien tiene abierta una sesión en la máquina.
 
 ### whoaim
 Muestra el usuario con el que estamos conectados
