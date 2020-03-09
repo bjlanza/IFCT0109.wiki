@@ -1,57 +1,4 @@
 # Tabla de contenidos
-- [Tabla de contenidos](#tabla-de-contenidos)
-- [Comandos terminal Linux (Bash)](#comandos-terminal-linux--bash-)
-  * [Cheatsheets](#cheatsheets)
-  * [Comandos de información](#comandos-de-informaci-n)
-    + [Man (Manual)](#man--manual-)
-    + [Help (Ayuda)](#help--ayuda-)
-    + [more](#more)
-    + [less](#less)
-    + [top](#top)
-    + [tail](#tail)
-  * [Comandos de navegación por el sistema de ficheros](#comandos-de-navegaci-n-por-el-sistema-de-ficheros)
-    + [ls (Listar)](#ls--listar-)
-    + [cd (Cambiar Directorio)](#cd--cambiar-directorio-)
-  * [Comandos de edición de ficheros y carpetas](#comandos-de-edici-n-de-ficheros-y-carpetas)
-    + [mv (mover)](#mv--mover-)
-    + [cp (copiar)](#cp--copiar-)
-    + [rm (remover - borrar)](#rm--remover---borrar-)
-    + [mkdir (crear directorio)](#mkdir--crear-directorio-)
-    + [rmdir (borrar directorio)](#rmdir--borrar-directorio-)
-    + [touch](#touch)
-    + [ln (enlazar - link)](#ln--enlazar---link-)
-  * [Comandos mostrar información](#comandos-mostrar-informaci-n)
-    + [cat (concatenar)](#cat--concatenar-)
-    + [tac (concatenar al revés)](#tac--concatenar-al-rev-s-)
-    + [echo (eco)](#echo--eco-)
-    + [stat (estadísticas)](#stat--estad-sticas-)
-    + [diff (diferencia)](#diff--diferencia-)
-  * [Comandos de búsqueda](#comandos-de-b-squeda)
-    + [locate (localizar)](#locate--localizar-)
-    + [find (Buscar)](#find--buscar-)
-  * [Comandos relativos a aplicaciones](#comandos-relativos-a-aplicaciones)
-    + [which](#which)
-    + [whereis](#whereis)
-    + [APT](#apt)
-  * [Comandos relativos a permisos](#comandos-relativos-a-permisos)
-    + [chmod](#chmod)
-      - [Permisos octales](#permisos-octales)
-  * [Comandos de rendimiento - gestión de procesos](#comandos-de-rendimiento---gesti-n-de-procesos)
-    + [Top](#top)
-    + [PS](#ps)
-    + [kill (Matar)](#kill--matar-)
-  * [Comandos utilidades](#comandos-utilidades)
-    + [WC (Word Count)](#wc--word-count-)
-  * [Comandos relativos a la gestión de usuarios](#comandos-relativos-a-la-gesti-n-de-usuarios)
-    + [id](#id)
-    + [whoaim](#whoaim)
-    + [useradd](#useradd)
-  * [Otros comandos](#otros-comandos)
-    + [Volcado de datos de terminal](#volcado-de-datos-de-terminal)
-
-<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
-
-
 # Comandos terminal Linux (Bash)
 
 
@@ -60,7 +7,7 @@
 
 ## Comandos de información
 
-### Man (Manual)
+### Man
 Ejecuta el manual del comando proporcionado como argumento
 
 ```console
@@ -71,7 +18,7 @@ Para salir pulsar **q**
 Si se desea añadir man en diferentes lenguajes podemos consultar el procedimiento descrito en:
 [https://askubuntu.com/questions/1113648/linux-man-pages-in-different-languages](https://askubuntu.com/questions/1113648/linux-man-pages-in-different-languages)
 
-### Help (Ayuda)
+### Help
 
 La mayoría de los comandos tienen un argumento para mostrar su ayuda.
 Para ello existe el argumento extendido **--help** y a veces su versión corta **-h**
@@ -90,7 +37,7 @@ Para ello existe el argumento extendido **--help** y a veces su versión corta *
 
 ## Comandos de navegación por el sistema de ficheros
 
-### ls (Listar)
+### ls
 Lista los archivos y directorios contenidos en el directorio en el que se ejecuta el comando.
 
 Argumentos habituales:
@@ -101,7 +48,7 @@ Argumentos habituales:
  ls -la
 ```
 
-### cd (Cambiar Directorio)
+### cd
 
 Cambia al directorio especificado
 
@@ -109,7 +56,7 @@ Cambia al directorio especificado
  cd /directorio/subdirectorio/
 ```
 
-**Casos especiales**
+####**Casos especiales**
 
 Cambiar subir un nivel en el árbol de directorios
 ```console
@@ -126,15 +73,15 @@ o
 ```
 
 ## Comandos de edición de ficheros y carpetas
-### mv (mover)
+### mv
 
-### cp (copiar)
+### cp
 
-### rm (remover - borrar)
+### rm
 
-### mkdir (crear directorio)
+### mkdir
 
-### rmdir (borrar directorio)
+### rmdir
 
 ### touch
 Crea un fichero con el nombre proporcionado
@@ -142,14 +89,14 @@ Crea un fichero con el nombre proporcionado
 touch nombrefichero
 ```
 
-Argumentos:
+####Argumentos
 
 * -t: Modifica la fecha de creación a la fecha proporcionada
 
 ```console
  touch -t 202003041220:22
 ```
-### ln (enlazar - link)
+### ln
 Crea enlaces (accesos directos)
 Los enlaces pueden ser hard o soft. Si son hard crea una copia referenciada completa del fichero. Si son soft crea un enlace símbolico que apunta a la localización del fichero. Si el fichero referenciado cambia de localización el enlace se "rompe".
 
@@ -162,25 +109,25 @@ Ejemplo de creación de un enlace simbólico.
 
 ## Comandos mostrar información
 
-### cat (concatenar)
+### cat
 
-### tac (concatenar al revés)
+### tac
 
-### echo (eco)
+### echo
 Muestra en terminal el objeto proporcionado, normalmente una variable.
 
 ```console
  echo $PS1
 ```
 
-### stat (estadísticas)
+### stat
 
-### diff (diferencia)
+### diff
 
 ## Comandos de búsqueda
-### locate (localizar)
+### locate
 
-### find (Buscar)
+### find
 El comando Find busca los archivos y carpetas que concuerden con los parámetros de búsqueda, pudiendo realizar acciones sobre dichos comandos.
 
 **Argumentos**
@@ -194,7 +141,7 @@ Borrar ficheros que se ajusten a un patrón de búsqueda
  find . -maxdepth 1 -type f -iname "fichero?" -exec rm {} \;
 ```
 
-## Comandos relativos a aplicaciones
+## Comandos_relativos_a_aplicaciones
 
 ### which
 
@@ -224,7 +171,7 @@ drwx-w-r--
  find . -maxdepth 1 -type f -iname "fichero?" -exec rm {} \;
 ```
 
-### PS
+### ps
 
 Muestra información de los procesos activos
 
@@ -232,12 +179,12 @@ Muestra información de los procesos activos
  ps -aux
 ```
 
-### kill (Matar)
+### kill
 Conocido como matar el proceso, finaliza el proceso indicado
 
-## Comandos utilidades
+## Comandos_utilidades
 
-### WC (Word Count)
+### wc
 
 ```console
  wc
