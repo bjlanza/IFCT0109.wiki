@@ -84,7 +84,8 @@ Superuser do. Ejecuta los comandos posteriores como administrador. Hay que tener
 Cambia el usuario actual a superusuario
 
 ## Cheatsheets
-
+* [Linux Training Academy](https://www.linuxtrainingacademy.com/linux-commands-cheat-sheet/)
+* [Cheatography](https://cheatography.com/davechild/cheat-sheets/linux-command-line/)
 
 ## Comandos de Ayuda
 
@@ -115,7 +116,7 @@ Para ello existe el argumento extendido **--help** y a veces su versión corta *
 
 ### info
 
-Ayuda GNU
+Ayuda GNU, contiene hipervínculos para navegar aunque esta un poco más desestructurada.
 
 ```console
  info comando
@@ -152,17 +153,6 @@ Si ejecutamos un comando con un espacio delante no se almacena en el historial d
 
 ## Comandos de navegación por el sistema de ficheros
 
-### ls
-Lista los archivos y directorios contenidos en el directorio en el que se ejecuta el comando.
-
-Argumentos habituales:
-* **-l**: Muestra los resultados como un listado
-* **-a**: Muestra todos los resultados incluyendo aquellos archivos y directorios ocultos
-
-```console
- ls -la
-```
-
 ### cd
 
 Cambia al directorio especificado
@@ -186,6 +176,28 @@ o
 ```console
  cd $HOME
 ```
+
+### ls
+Lista los archivos y directorios contenidos en el directorio en el que se ejecuta el comando.
+
+Argumentos habituales:
+* **-l**: Muestra los resultados como un listado
+* **-a**: Muestra todos los resultados incluyendo aquellos archivos y directorios ocultos
+
+```console
+ ls -la
+```
+
+### pwd
+**Print working directory**
+Imprime en consola el directorio actual.
+
+```console
+ bjlanza@kali:~$ pwd
+/home/bjlanza/
+
+```
+
 ### tree
 Muestra el árbol de directorios desde el directorio donde se ejecuta.
 No viene por defecto instalado en Kali Linux
@@ -339,7 +351,7 @@ Conocido como matar el proceso, finaliza el proceso indicado
  kill 94848 -9
 ```
 
-## Comandos_utilidades
+## Comandos utilidades
 
 ### wc
 
@@ -362,11 +374,17 @@ bjlanza
 
 ## Comandos relativos a redes
 
+### hostname
+
 ### ping
 
 ### ifconfig
 
 ### netstat
+
+### wget
+
+### curl
 
 ## Editores de texto
 
