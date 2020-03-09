@@ -83,7 +83,6 @@ o
 
 ### touch
 Crea un fichero con el nombre proporcionado
-
 ```console
 touch nombrefichero
 ```
@@ -95,6 +94,16 @@ Argumentos:
 ```console
  touch -t 202003041220:22
 ```
+### ln (enlazar - link)
+Crea enlaces (accesos directos)
+Los enlaces pueden ser hard o soft. Si son hard crea una copia referenciada completa del fichero. Si son soft crea un enlace símbolico que apunta a la localización del fichero. Si el fichero referenciado cambia de localización el enlace se "rompe".
+
+Ejemplo de creación de un enlace simbólico.
+```console
+ ln -s /etc/init.d acceso_a_init.d
+```
+
+[Diferencias entre soft y hard links](https://www.moreofless.co.uk/linux-difference-soft-symbolic-link-and-hard-link/)Diferencias entre soft y hard links
 
 ## Comandos mostrar información
 
@@ -103,6 +112,11 @@ Argumentos:
 ### tac (concatenar al revés)
 
 ### echo (eco)
+Muestra en terminal el objeto proporcionado, normalmente una variable.
+
+```console
+ echo $PS1
+```
 
 ### stat (estadísticas)
 
@@ -124,6 +138,29 @@ Borrar ficheros que se ajusten a un patrón de búsqueda
 ```console
  find . -maxdepth 1 -type f -iname "fichero?" -exec rm {} \;
 ```
+
+## Comandos relativos a aplicaciones
+
+### which
+
+### whereis
+
+### APT
+
+## Comandos relativos a permisos
+
+### chmod
+
+#### Permisos octales
+* 4-r (Read) - Permisos de lectura
+* 2-w (Write) - Permisos de escritura
+* 1-x (eXecution) - Permisos de ejecución
+
+```console
+ find . -maxdepth 1 -type f -iname "fichero?" -exec rm {} \;
+```
+
+drwx-w-r--
 
 ## Comandos de rendimiento - gestión de procesos
 
@@ -158,8 +195,8 @@ Conocido como matar el proceso, finaliza el proceso indicado
 ### whoaim
 Muestra el usuario con el que estamos conectados
 ```console
-foo@bar:~$ whoami
-foo
+bjlanza@kali:~$ whoami
+bjlanza
 ```
 
 ### useradd
