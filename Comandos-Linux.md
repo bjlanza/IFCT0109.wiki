@@ -1,5 +1,8 @@
 # Comandos terminal Linux (Bash)
 
+## Cheatsheets
+
+
 ## Comandos de información
 
 ### Man (Manual)
@@ -10,25 +13,99 @@ man top
 ```
 Para salir pulsar **q**
 
+### Help (Ayuda)
+
+La mayoría de los comandos tienen un argumento para mostrar su ayuda.
+Para ello existe el argumento extendido **--help** y a veces su versión corta **-h**
+
+```console
+ cp --help
+```
+
 ## Comandos de edición de ficheros y carpetas
 
-### Touch
+### ls (Listar)
+Lista los archivos y directorios contenidos en el directorio en el que se ejecuta el comando.
+
+Argumentos habituales:
+* **-l**: Muestra los resultados como un listado
+* **-a**: Muestra todos los resultados incluyendo aquellos archivos y directorios ocultos
+
+```console
+ ls -la
+```
+
+### cd (Cambiar Directorio)
+
+Cambia al directorio especificado
+
+```console
+ cd /directorio/subdirectorio/
+```
+
+**Casos especiales**
+
+Cambiar subir un nivel en el árbol de directorios
+```console
+ cd ..
+```
+
+Cambiar al directorio HOME (/home/nombredeusuario/)
+```console
+ cd
+```
+o
+```console
+ cd $HOME
+```
+
+### mv (mover)
+
+### cp (copiar)
+
+### rm (remover - borrar)
+
+### mkdir (crear directorio)
+
+### rmdir (borrar directorio)
+
+### touch
 Crea un fichero con el nombre proporcionado
 
 ```console
 touch nombrefichero
 ```
 
+Argumentos:
+
+* -t: Modifica la fecha de creación a la fecha proporcionada
+
+```console
+ touch -t 202003041220:22
+```
+
+## Comandos mostrar información
+
+### cat
+
+### tac
+
+### echo
+
+### stat
+
+### diff
+
 ## Comandos de búsqueda
 
-
-### Find
+### Find (Buscar)
 El comando Find busca los archivos y carpetas que concuerden con los parámetros de búsqueda, pudiendo realizar acciones sobre dichos comandos.
 
 **Argumentos**
 * **-iname**: Busca sin ser sensible a mayúsculas
 * **-maxdepth**: Busca hasta el nivel de profundidad máximo definido (Ex: _-maxdepth 3_)
 * **-type**: Busca ficheros o carpetas (Ex: _-type f)
+* **-mtime**: Especifica un rango temporal de la creación del fichero (Ex: _-mtime -1)
 
 Borrar ficheros que se ajusten a un patrón de búsqueda
 ```console
@@ -54,6 +131,17 @@ Muestra información de los procesos activos
 
 ### WC (Word Count)
 
+```console
+ wc
+```
+
+## Comandos relativos a la gestión de usuarios
+
+### id
+
+### whoaim
+
+### useradd
 
 ## Otros comandos
 
