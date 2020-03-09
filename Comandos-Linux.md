@@ -1,61 +1,5 @@
 ## Tabla de Contenidos
-- [Tabla de Contenidos](#tabla-de-contenidos)
-- [sudo](#sudo)
-  * [su](#su)
-- [Cheatsheets](#cheatsheets)
-- [Comandos de Ayuda](#comandos-de-ayuda)
-  * [man](#man)
-    + [Recrear base de datos de manuales](#recrear-base-de-datos-de-manuales)
-  * [help](#help)
-  * [info](#info)
-  * [history](#history)
-- [Comandos de Información](#comandos-de-informaci-n)
-  * [more](#more)
-  * [less](#less)
-  * [top](#top)
-  * [tail](#tail)
-- [Comandos de navegación por el sistema de ficheros](#comandos-de-navegaci-n-por-el-sistema-de-ficheros)
-  * [ls](#ls)
-  * [cd](#cd)
-    + [Casos especiales](#casos-especiales)
-- [Comandos de edición de ficheros y carpetas](#comandos-de-edici-n-de-ficheros-y-carpetas)
-  * [mv](#mv)
-  * [cp](#cp)
-  * [rm](#rm)
-  * [mkdir](#mkdir)
-  * [rmdir](#rmdir)
-  * [touch](#touch)
-    + [Argumentos](#argumentos)
-  * [ln](#ln)
-- [Comandos mostrar información](#comandos-mostrar-informaci-n)
-  * [cat](#cat)
-  * [tac](#tac)
-  * [echo](#echo)
-  * [stat](#stat)
-  * [diff](#diff)
-- [Comandos de búsqueda](#comandos-de-b-squeda)
-  * [locate](#locate)
-  * [find](#find)
-- [Comandos_relativos_a_aplicaciones](#comandos-relativos-a-aplicaciones)
-  * [which](#which)
-  * [whereis](#whereis)
-  * [apt](#apt)
-    + [purge](#purge)
-- [Comandos relativos a permisos](#comandos-relativos-a-permisos)
-  * [chmod](#chmod)
-    + [Permisos octales](#permisos-octales)
-- [Comandos de rendimiento - gestión de procesos](#comandos-de-rendimiento---gesti-n-de-procesos)
-  * [Top](#top)
-  * [ps](#ps)
-  * [kill](#kill)
-- [Comandos_utilidades](#comandos-utilidades)
-  * [wc](#wc)
-- [Comandos relativos a la gestión de usuarios](#comandos-relativos-a-la-gesti-n-de-usuarios)
-  * [id](#id)
-  * [whoaim](#whoaim)
-  * [useradd](#useradd)
-- [Otros comandos](#otros-comandos)
-  * [Volcado de datos de terminal](#volcado-de-datos-de-terminal)
+
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
@@ -171,6 +115,34 @@ o
 ```console
  cd $HOME
 ```
+### tree
+Muestra el árbol de directorios desde el directorio donde se ejecuta.
+No viene por defecto instalado en Kali Linux
+
+Instalación
+```console
+ sudo apt install tree
+```
+
+## Comandos relativos a la gestión de la máquina
+
+### shutdown
+
+```console
+ sudo shutdown -h now
+```
+
+### halt
+
+```console
+ sudo halt
+```
+
+### reboot
+
+```console
+ sudo reboot now
+```
 
 ## Comandos de edición de ficheros y carpetas
 ### mv
@@ -246,7 +218,7 @@ Borrar ficheros que se ajusten a un patrón de búsqueda
  find . -maxdepth 1 -type f -iname "fichero?" -exec rm {} \;
 ```
 
-## Comandos_relativos_a_aplicaciones
+## Comandos relativos a aplicaciones
 
 ### which
 
@@ -316,6 +288,26 @@ bjlanza
 ```
 
 ### useradd
+
+## Comandos relativos a redes
+
+### ping
+
+### ifconfig
+
+### netstat
+
+## Editores de texto
+
+### Nano
+
+### Vim
+
+## Grep
+
+## Gestión de terminales
+
+### tellinit
 
 ## Otros comandos
 
