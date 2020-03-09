@@ -32,6 +32,9 @@ Para ello existe el argumento extendido **--help** y a veces su versión corta *
 
 ### less
 
+### top
+
+### tail
 
 ## Comandos de navegación por el sistema de ficheros
 
