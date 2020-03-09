@@ -52,14 +52,21 @@
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
+## sudo
+
+Superuser do. Ejecuta los comandos posteriores como administrador. Hay que tener especial cuidado con este comando
+
+### su
+
+Cambia el usuario actual a superusuario
 
 ## Cheatsheets
 
 
-## Comandos de información
+## Comandos de Ayuda
 
-### Man
-Ejecuta el manual del comando proporcionado como argumento
+### man
+Ejecuta el manual del comando proporcionado como argumento.
 
 ```console
 man top
@@ -68,6 +75,11 @@ Para salir pulsar **q**
 
 Si se desea añadir man en diferentes lenguajes podemos consultar el procedimiento descrito en:
 [https://askubuntu.com/questions/1113648/linux-man-pages-in-different-languages](https://askubuntu.com/questions/1113648/linux-man-pages-in-different-languages)
+
+#### Recrear base de datos de manuales
+```console
+sudo mandb -c
+```
 
 ### Help
 
@@ -78,6 +90,7 @@ Para ello existe el argumento extendido **--help** y a veces su versión corta *
  cp --help
 ```
 
+## Comandos de Información
 ### more
 
 ### less
@@ -107,7 +120,7 @@ Cambia al directorio especificado
  cd /directorio/subdirectorio/
 ```
 
-####**Casos especiales**
+#### Casos especiales
 
 Cambiar subir un nivel en el árbol de directorios
 ```console
@@ -125,6 +138,11 @@ o
 
 ## Comandos de edición de ficheros y carpetas
 ### mv
+Mueve un fichero de una localización a otra. También sirve para renombrar un fichero
+
+```console
+ mv 
+```
 
 ### cp
 
@@ -140,7 +158,7 @@ Crea un fichero con el nombre proporcionado
 touch nombrefichero
 ```
 
-####Argumentos
+#### Argumentos
 
 * -t: Modifica la fecha de creación a la fecha proporcionada
 
@@ -198,7 +216,8 @@ Borrar ficheros que se ajusten a un patrón de búsqueda
 
 ### whereis
 
-### APT
+### apt
+
 
 ## Comandos relativos a permisos
 
@@ -232,6 +251,10 @@ Muestra información de los procesos activos
 
 ### kill
 Conocido como matar el proceso, finaliza el proceso indicado
+
+```console
+ kill 94848 -9
+```
 
 ## Comandos_utilidades
 
