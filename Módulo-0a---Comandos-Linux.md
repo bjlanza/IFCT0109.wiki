@@ -11,7 +11,9 @@ man top
 
 ## Comandos de edición de ficheros y carpetas
 
-Touch
+### Touch
+Crea un fichero con el nombre proporcionado
+
 ```console
 touch nombrefichero
 ```
@@ -23,7 +25,9 @@ touch nombrefichero
 El comando Find busca los archivos y carpetas que concuerden con los parámetros de búsqueda, pudiendo realizar acciones sobre dichos comandos.
 
 **Argumentos**
+* ** -iname**: Busca sin ser sensible a mayúsculas
 * **-maxdepth**: Busca hasta el nivel de profundidad máximo definido (Ex: _-maxdepth 3_)
+* **-type**: Busca ficheros o carpetas (Ex: _-type f)
 
 Borrar ficheros que se ajusten a un patrón de búsqueda
 ```console
