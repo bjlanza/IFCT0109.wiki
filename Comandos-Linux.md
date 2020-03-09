@@ -254,6 +254,13 @@ Muestra información sobre el sistema operativo.
  sudo reboot now
 ```
 
+### uptime
+Muestra
+
+```console
+ sudo uptime
+```
+
 ## Comandos de edición de ficheros y carpetas
 ### mv
 Mueve un fichero de una localización a otra. También sirve para renombrar un fichero.
@@ -390,6 +397,15 @@ drwx-w-r--
 ```console
  top
 ```
+**IMPORTANTE Load Average**
+
+***
+
+(0.45 0.17 0.12)
+
+Ultimo minuto
+Últimos 5 minutos
+Últimos 15 minutos
 
 ### ps
 
