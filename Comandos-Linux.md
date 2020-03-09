@@ -152,9 +152,17 @@ Si ejecutamos un comando con un espacio delante no se almacena en el historial d
 
 ### less
 
-### top
+### head
+Muestra las primeras líneas de un fichero. Por defecto las 10 primeras.
+```console
+ head fichero
+```
 
 ### tail
+Muestra las últimas líneas de un fichero. Por defecto las 10 últimas.
+```console
+ tail fichero
+```
 
 ## Comandos de navegación por el sistema de ficheros
 
@@ -375,9 +383,9 @@ drwx-w-r--
 
 ## Comandos de rendimiento - gestión de procesos
 
-### Top
+### top
 ```console
- find . -maxdepth 1 -type f -iname "fichero?" -exec rm {} \;
+ top
 ```
 
 ### ps
@@ -389,8 +397,13 @@ Muestra información de los procesos activos
 ```
 
 ### kill
-Conocido como matar el proceso, finaliza el proceso indicado
+Conocido como matar el proceso, finaliza el proceso con el pID proporcionado
 
+```console
+ kill 94848 -9
+```
+
+Para saber el id de un proceso realiza un ps Aux
 ```console
  kill 94848 -9
 ```
