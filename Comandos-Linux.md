@@ -688,6 +688,50 @@ bjlanza
 
 ### useradd
 
+Añadir usuario. Añade un usuario
+
+```console
+ sudo adduser <usuario>
+``` 
+
+**Opciones**
+* **-c** ‘<comentario>’. Permite añadir un comentario al usuario, como puede ser su nombre real.
+* **-d** <directorio>. Esta opción nos permite cambiar el directorio por defecto del usuario, que suele ser /home/<usuario>.
+* **-e** <YYYYMMDD>. Permite seleccionar la fecha en la que la cuenta se deshabilitará. Debe introducirse en el formato indicado: añomesdía.
+* **-f** <días>. Nos permite seleccionar el tiempo en días a partir de la fecha de expiración de la contraseña en la cual la cuenta se deshabilitará. Con un valor de -1, no lo hará.
+* **-g** <grupo>. Permite añadir el usuario a un grupo. Debe existir con anterioridad para poder añadirlo. Podemos introducir el grupo por su nombre o por su ID.
+* **-G** <grupos>. Similar a la opción anterior, pero permite introducir varios grupos separados por comas.
+* **-m.** Crea el directorio del usuario si no existe.
+* **-M.** No crea el directorio del usuario.
+* **-n.** No crea un grupo privado para el usuario.
+* **-r.** La cuenta se convierte en cuenta del sistema, con ID de usuario (UID) menor a 500 y sin directorio.
+* **-p** <contraseña>. Establece una contraseña de usuario. Se puede crear posteriormente con el comando passwd <usuario>. Se encriptará con crypt.
+* **-s** <shell>. Permite modificar la shell de inicio de sesión del usuario, por defecto /bin/bash.
+* **-u** <UID>. Nos permite especificar la ID del usuario, debe ser mayor a 499 y única.
+Fuente: https://eodos.net/gnu-linux/comando-adduser#.XmfF_EBFzIU
+
+Ejemplos:
+
+**Añadir usuario con comentario.**
+```console
+ sudo adduser -c "Borja Lanza, bjlanza@gmail.com" bjlanza
+``` 
+
+** Usermod
+
+Modifica los atributos y parámetros de un usuario.
+
+Modificar el directorio home de un usuario
+
+```console
+ sudo usermod -d /var/www/html/bjlanza bjlanza
+``` 
+
+Cambia la Shell de un usuario.
+```console
+ sudo usermod -s /bin/ksh bjlanza
+``` 
+
 ## Comandos relativos a redes
 
 ### hostname
@@ -705,6 +749,13 @@ Ejecuta un ping a la dirección IP especificada. En Linux el ping es continuo ha
 ```
 
 ### ifconfig
+Muestra la información de los interfaces de red de la máquina. Actualmente este comando se ejecuta con otra sintaxis.
+
+```console 
+ ip a
+```
+
+![info_ipa](https://user-images.githubusercontent.com/4384524/76325738-f5db9f80-62e7-11ea-827f-bd8f27eac480.png)
 
 ### netstat
 Muestra un informe detallado de las conexiones establecidas por la máquina. Especificando puerto y servicio.
@@ -715,12 +766,14 @@ Muestra un informe detallado de las conexiones establecidas por la máquina. Esp
 ![netstat_info](https://user-images.githubusercontent.com/4384524/76323375-ec9d0380-62e4-11ea-9557-8803f6d524e5.png)
 
 ### wget
+Utilidad que descarga el contenido de la dirección proporcionada.
 
 ```console
  wget http://www.direccionweb.com
 ```
 
 ### curl
+Utilidad que descarga el contenido de la dirección proporcionada.
 
 ```console
  curl http://www.direccionweb.com
@@ -728,6 +781,11 @@ Muestra un informe detallado de las conexiones establecidas por la máquina. Esp
 
 ## Editores de texto
 ### Gedit
+
+Editor texto Linux
+```console
+ gedit fichero
+```
 
 ### Nano
 
@@ -742,12 +800,12 @@ Si el fichero que se indica no existe, nano lo crea.
 Para salir presionar control + X.
 
 ### Vim
-
+Editor de texto Linux.
 
 ## Comandos criptografía
 
 ### md5sum
-Muestra el hash md5 de un fichero. 
+Calcula y muestra el hash con el algoritmo md5 de un fichero. 
 
 ```console
  md5sum fichero
@@ -755,6 +813,8 @@ Muestra el hash md5 de un fichero.
 ![info_md5](https://user-images.githubusercontent.com/4384524/76325159-4dc5d680-62e7-11ea-9ee8-2f4273978983.png)
 
 ### sha256sum
+
+Calcula y muestra el hash con el algoritmo SHA 256.
 
 ```console
  md5sum fichero
