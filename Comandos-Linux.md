@@ -1,89 +1,4 @@
 ## Tabla de Contenidos
-- [Tabla de Contenidos](#tabla-de-contenidos)
-- [sudo](#sudo)
-  * [su](#su)
-- [Cheatsheets](#cheatsheets)
-- [Comandos de Ayuda](#comandos-de-ayuda)
-  * [man](#man)
-    + [Recrear base de datos de manuales](#recrear-base-de-datos-de-manuales)
-  * [help](#help)
-  * [info](#info)
-  * [history](#history)
-- [Comandos de Información](#comandos-de-informaci-n)
-  * [more](#more)
-  * [less](#less)
-  * [head](#head)
-  * [tail](#tail)
-- [Comandos de navegación por el sistema de ficheros](#comandos-de-navegaci-n-por-el-sistema-de-ficheros)
-  * [cd](#cd)
-    + [Casos especiales](#casos-especiales)
-  * [ls](#ls)
-  * [pwd](#pwd)
-  * [tree](#tree)
-- [Comandos relativos a la gestión de la máquina](#comandos-relativos-a-la-gesti-n-de-la-m-quina)
-  * [uname](#uname)
-  * [shutdown](#shutdown)
-  * [halt](#halt)
-  * [reboot](#reboot)
-  * [uptime](#uptime)
-- [Comandos de edición de ficheros y carpetas](#comandos-de-edici-n-de-ficheros-y-carpetas)
-  * [mv](#mv)
-  * [cp](#cp)
-  * [rm](#rm)
-  * [mkdir](#mkdir)
-  * [rmdir](#rmdir)
-  * [touch](#touch)
-    + [Argumentos](#argumentos)
-  * [ln](#ln)
-- [Comandos mostrar información](#comandos-mostrar-informaci-n)
-  * [cat](#cat)
-  * [tac](#tac)
-  * [echo](#echo)
-  * [stat](#stat)
-  * [diff](#diff)
-- [Comandos de búsqueda](#comandos-de-b-squeda)
-  * [locate](#locate)
-  * [find](#find)
-- [Comandos relativos a aplicaciones](#comandos-relativos-a-aplicaciones)
-  * [which](#which)
-  * [whereis](#whereis)
-  * [apt](#apt)
-    + [update](#update)
-    + [upgrade](#upgrade)
-    + [install](#install)
-    + [purge](#purge)
-- [Comandos relativos a permisos](#comandos-relativos-a-permisos)
-  * [chmod](#chmod)
-    + [Permisos octales](#permisos-octales)
-- [Comandos de rendimiento - gestión de procesos](#comandos-de-rendimiento---gesti-n-de-procesos)
-  * [top](#top)
-  * [ps](#ps)
-  * [kill](#kill)
-- [Comandos utilidades](#comandos-utilidades)
-  * [wc](#wc)
-- [Comandos relativos a la gestión de usuarios](#comandos-relativos-a-la-gesti-n-de-usuarios)
-  * [id](#id)
-  * [w](#w)
-  * [whoaim](#whoaim)
-  * [useradd](#useradd)
-- [Comandos relativos a redes](#comandos-relativos-a-redes)
-  * [hostname](#hostname)
-  * [ping](#ping)
-  * [ifconfig](#ifconfig)
-  * [netstat](#netstat)
-  * [wget](#wget)
-  * [curl](#curl)
-- [Editores de texto](#editores-de-texto)
-  * [Gedit](#gedit)
-  * [Nano](#nano)
-  * [Vim](#vim)
-- [Grep](#grep)
-- [Gestión de terminales](#gesti-n-de-terminales)
-  * [tellinit](#tellinit)
-- [Otros comandos](#otros-comandos)
-  * [Volcado de datos de terminal](#volcado-de-datos-de-terminal)
-
-<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
 
 ## sudo
@@ -433,9 +348,9 @@ Conocido como matar el proceso, finaliza el proceso con el pID proporcionado
  kill 94848 -9
 ```
 
-Para saber el id de un proceso realiza un ps Aux
+Para saber el id de un proceso realiza un ps -aux
 ```console
- kill 94848 -9
+ ps -aux
 ```
 
 ## Comandos utilidades
@@ -449,9 +364,28 @@ Para saber el id de un proceso realiza un ps Aux
 ## Comandos relativos a la gestión de usuarios
 
 ### id
+Comando que muestra los grupos a los que pertenece nuestro usuario.
+
+```console
+id
+```
+![info_id](https://user-images.githubusercontent.com/4384524/76324090-d2aff080-62e5-11ea-9a8f-7403440f8ca6.png)
 
 ### w
 who. Comando que muestra quien tiene abierta una sesión en la máquina.
+
+```console
+ w
+```
+![info_who](https://user-images.githubusercontent.com/4384524/76323906-9b414400-62e5-11ea-9672-40272c0189cf.png)
+
+### who
+
+Comando que muestra que sesión tenemos abierta como usuario.
+
+```console
+ who
+```
 
 ### whoaim
 Muestra el usuario con el que estamos conectados
@@ -465,23 +399,88 @@ bjlanza
 ## Comandos relativos a redes
 
 ### hostname
+Muestra el nombre de la maquina en un entorno red.
+
+```console
+ hostname
+```
 
 ### ping
+Ejecuta un ping a la dirección IP especificada. En Linux el ping es continuo hasta que se cancele.
+
+```console
+ ping 192.168.1.255
+```
 
 ### ifconfig
 
 ### netstat
+Muestra un informe detallado de las conexiones establecidas por la máquina. Especificando puerto y servicio.
+
+```console
+ netstat
+```
+![netstat_info](https://user-images.githubusercontent.com/4384524/76323375-ec9d0380-62e4-11ea-9557-8803f6d524e5.png)
 
 ### wget
 
+```console
+ wget http://www.direccionweb.com
+```
+
 ### curl
+
+```console
+ curl http://www.direccionweb.com
+```
 
 ## Editores de texto
 ### Gedit
 
 ### Nano
 
+Nano es un editor de texto incorporado en las mayorías de las distribuciones de Linux.
+Si el fichero que se indica no existe, nano lo crea.
+
+```console
+ nano fichero
+```
+![info_nano](https://user-images.githubusercontent.com/4384524/76323544-24a44680-62e5-11ea-9252-ace5b5483554.png)
+
+Para salir presionar control + X.
+
 ### Vim
+
+
+## Comandos criptografía
+
+### md5sum
+Muestra el hash md5 de un fichero. 
+
+```console
+ md5sum fichero
+```
+![info_md5](https://user-images.githubusercontent.com/4384524/76325159-4dc5d680-62e7-11ea-9ee8-2f4273978983.png)
+
+### sha256sum
+
+```console
+ md5sum fichero
+```
+![sha256_info](https://user-images.githubusercontent.com/4384524/76325187-56b6a800-62e7-11ea-982f-0fbe19ee0dec.png)
+
+#### Argumentos
+
+* ** -b, --binary:** Lee el fichero en binario.
+* **-c, --check:** Lee el SHA256 sums del fichero y lo comprueba.
+* **--tag:** Crea un checksum estilo BSD
+* **-t, --text:** Lee el fichero en modo texto (por defecto)
+
+#### Sintaxis
+sha256sum [OPTION]... [FILE]…
+
+#### Quiere saber más
+[https://www.computerhope.com/unix/sha256sum.htm](https://www.computerhope.com/unix/sha256sum.htm)
 
 ## Grep
 
