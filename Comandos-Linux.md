@@ -1,4 +1,99 @@
 ## Tabla de Contenidos
+- [Tabla de Contenidos](#tabla-de-contenidos)
+- [sudo](#sudo)
+  * [su](#su)
+- [Cheatsheets](#cheatsheets)
+- [Comandos de Ayuda](#comandos-de-ayuda)
+  * [man](#man)
+    + [Recrear base de datos de manuales](#recrear-base-de-datos-de-manuales)
+  * [help](#help)
+  * [info](#info)
+  * [history](#history)
+- [Comandos de Información](#comandos-de-informaci-n)
+  * [more](#more)
+  * [less](#less)
+  * [head](#head)
+  * [tail](#tail)
+- [Comandos de navegación por el sistema de ficheros](#comandos-de-navegaci-n-por-el-sistema-de-ficheros)
+  * [cd](#cd)
+    + [Casos especiales](#casos-especiales)
+  * [ls](#ls)
+  * [pwd](#pwd)
+  * [tree](#tree)
+- [Comandos relativos a la gestión de la máquina](#comandos-relativos-a-la-gesti-n-de-la-m-quina)
+  * [uname](#uname)
+  * [shutdown](#shutdown)
+  * [halt](#halt)
+  * [reboot](#reboot)
+  * [uptime](#uptime)
+- [Comandos de edición de ficheros y carpetas](#comandos-de-edici-n-de-ficheros-y-carpetas)
+  * [mv](#mv)
+  * [cp](#cp)
+  * [rm](#rm)
+  * [mkdir](#mkdir)
+  * [rmdir](#rmdir)
+  * [touch](#touch)
+    + [Argumentos](#argumentos)
+  * [ln](#ln)
+- [Comandos mostrar información](#comandos-mostrar-informaci-n)
+  * [cat](#cat)
+  * [tac](#tac)
+  * [echo](#echo)
+  * [stat](#stat)
+  * [diff](#diff)
+- [Comandos de búsqueda](#comandos-de-b-squeda)
+  * [locate](#locate)
+  * [find](#find)
+- [Comandos relativos a aplicaciones](#comandos-relativos-a-aplicaciones)
+  * [which](#which)
+  * [whereis](#whereis)
+  * [apt](#apt)
+    + [update](#update)
+    + [upgrade](#upgrade)
+    + [install](#install)
+    + [remove](#remove)
+    + [purge](#purge)
+    + [list](#list)
+    + [+Info](#-info)
+- [Comandos relativos a permisos](#comandos-relativos-a-permisos)
+  * [chmod](#chmod)
+    + [Permisos octales](#permisos-octales)
+- [Comandos de rendimiento - gestión de procesos](#comandos-de-rendimiento---gesti-n-de-procesos)
+  * [top](#top)
+  * [ps](#ps)
+  * [kill](#kill)
+- [Comandos utilidades](#comandos-utilidades)
+  * [wc](#wc)
+- [Comandos relativos a la gestión de usuarios](#comandos-relativos-a-la-gesti-n-de-usuarios)
+  * [id](#id)
+  * [w](#w)
+  * [who](#who)
+  * [whoaim](#whoaim)
+  * [useradd](#useradd)
+- [Comandos relativos a redes](#comandos-relativos-a-redes)
+  * [hostname](#hostname)
+  * [ping](#ping)
+  * [ifconfig](#ifconfig)
+  * [netstat](#netstat)
+  * [wget](#wget)
+  * [curl](#curl)
+- [Editores de texto](#editores-de-texto)
+  * [Gedit](#gedit)
+  * [Nano](#nano)
+  * [Vim](#vim)
+- [Comandos criptografía](#comandos-criptograf-a)
+  * [md5sum](#md5sum)
+  * [sha256sum](#sha256sum)
+    + [Argumentos](#argumentos-1)
+    + [Sintaxis](#sintaxis)
+    + [Quiere saber más](#quiere-saber-m-s)
+- [Grep](#grep)
+- [Gestión de terminales](#gesti-n-de-terminales)
+  * [tellinit](#tellinit)
+- [Otros comandos](#otros-comandos)
+  * [Volcado de datos de terminal](#volcado-de-datos-de-terminal)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
 
 ## sudo
@@ -21,9 +116,9 @@ Ejecuta el manual del comando proporcionado como argumento.
 ```console
 man top
 ```
-Para salir pulsar **q**
+**Para salir pulsar **q****
 
-Para visualizar un manual en el entorno gráfico
+**Para visualizar un manual en el entorno gráfico.**
 ```console
 yelp man:cat
 ```
@@ -39,7 +134,7 @@ sudo mandb -c
 ### help
 
 La mayoría de los comandos tienen un argumento para mostrar su ayuda.
-Para ello existe el argumento extendido **--help** y a veces su versión corta **-h**
+Para ello existe el argumento extendido **--help** y a veces su versión corta **-h**.
 
 ```console
  cp --help
@@ -69,14 +164,43 @@ Ejecutar un comando listado en history.
  !21
 ```
 
-
 Nota:
-Si ejecutamos un comando con un espacio delante no se almacena en el historial de history
+**Si ejecutamos un comando con un espacio delante no se almacena en el historial de history**
 
 ## Comandos de Información
 ### more
+Muestra un fichero en el terminal. Opciones limitadas de navegación.
+Sintaxis
+more [opciones] nombre_archivo
+
+```console
+ more -c fichero.txt
+```
+
+**Opciones:\n**
+**-c:** Limpia la pantalla antes de mostrar el archivo.
+**-e:** Salir inmediatamente después de escribir la última línea del último archivo en la lista de argumentos.
+**-n:** Especifica cuántas líneas se muestran en la pantalla para un archivo dado.
+**+n:** Inicia el archivo desde la línea del número dado. 
 
 ### less
+
+El comando less se usa para mostrar texto en la pantalla del terminal. Sólo muestra el texto del archivo dado. No se puede editar o manipular el texto. Para mostrar el archivo desde la línea especificada, se introduce el número de línea seguido de dos puntos (:). Permite el movimiento hacia adelante y hacia detrás en la navegación del archivo.
+
+Sintaxis:
+less [opciones] nombre_de_archivo
+
+
+```console
+ less -3 fichero1.txt
+```
+
+Opciones:\n
+
+* **-c:** Limpia la pantalla antes de mostrar.
+* **+n:** Inicia el archivo desde el número dado.
+* **:p :**Examina el archivo previo en la lista de línea de comandos.
+* **:d :**Elimina el archivo actual de la lista de archivos.
 
 ### head
 Muestra las primeras líneas de un fichero. Por defecto las 10 primeras.
@@ -101,6 +225,11 @@ Cambia al directorio especificado
 ```
 
 #### Casos especiales
+
+Ir al directorio raíz
+```console
+ cd /
+```
 
 Cambiar subir un nivel en el árbol de directorios
 ```console
@@ -368,18 +497,79 @@ Borrar ficheros que se ajusten a un patrón de búsqueda
 ## Comandos relativos a aplicaciones
 
 ### which
+Da la ruta donde se encuentra el binario de una aplicación.
+![info_which](https://user-images.githubusercontent.com/4384524/76329359-c0858080-62ec-11ea-8584-dff9e873aaa7.png)
 
 ### whereis
 
+Muestra donde se encuentra los ficheros referentes a una aplicación.
+
+![info_whereis](https://user-images.githubusercontent.com/4384524/76329450-e1e66c80-62ec-11ea-87ad-3ce71f5a6b8c.png)
+
 ### apt
 Advance Package Tool - Herramienta avanzada de gestión de paquetes
-Herramienta de gestión de paquetes que utilizan las distribuciones de la familia debian.
+Herramienta de gestión de paquetes que utilizan las distribuciones de la familia debian. En la mayoría de las veces necesitaremos permisos de administrador por lo que ejecutaremos sudo.
 
 #### update
+Descarga y actualiza la lista de paquetes disponibles en los repositorios configurados.
+
+```console
+ sudo apt update
+```
+
 #### upgrade
+
+Actualiza los paquetes actualizables
+```console
+ sudo apt upgrade
+```
+Para actualizar un paquete concreton ejecutar.
+
+```console
+ sudo apt upgrade paquete_aplicacion
+```
+
 #### install
+
+Instala un paquete. Si tiene dependencias listadas también las instala.
+
+```console
+ sudo apt install paquete_aplicacion
+```
+#### remove
+Elimina un paquete concreto.
+```console
+ sudo apt purge paquete_aplicacion
+```
+
 #### purge
-apt purge
+Purga un paquete. Esto significa no solo borrar el paquete si no eliminar también todos los ficheros relacionados.
+```console
+ sudo apt purge paquete_aplicacion
+```
+
+#### list
+Listar paquetes que cumplan con ciertos criterios.
+
+Listar todos los paquetes actualizables.
+
+```console
+ sudo apt list --upgradable
+```
+
+Listar los paquetes instalados.
+```console
+ sudo apt list --installed
+```
+
+Comprobar si una aplicación esta instalado
+```console
+ sudo apt list --installed
+```
+
+#### +Info
+Para más información
+[https://codeburst.io/a-beginners-guide-to-using-apt-get-commands-in-linux-ubuntu-d5f102a56fc4](https://codeburst.io/a-beginners-guide-to-using-apt-get-commands-in-linux-ubuntu-d5f102a56fc4)
 
 ## Comandos relativos a permisos
 
