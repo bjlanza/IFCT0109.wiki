@@ -33,7 +33,6 @@
   * [mkdir](#mkdir)
   * [rmdir](#rmdir)
   * [touch](#touch)
-    + [Argumentos](#argumentos)
   * [ln](#ln)
 - [Comandos mostrar información](#comandos-mostrar-informaci-n)
   * [cat](#cat)
@@ -58,10 +57,15 @@
 - [Comandos relativos a permisos](#comandos-relativos-a-permisos)
   * [chmod](#chmod)
     + [Permisos octales](#permisos-octales)
+    + [+Info](#-info-1)
+  * [chown](#chown)
 - [Comandos de rendimiento - gestión de procesos](#comandos-de-rendimiento---gesti-n-de-procesos)
   * [top](#top)
   * [ps](#ps)
+  * [Jobs](#jobs)
   * [kill](#kill)
+  * [pstree](#pstree)
+  * [crontab](#crontab)
 - [Comandos utilidades](#comandos-utilidades)
   * [wc](#wc)
 - [Comandos relativos a la gestión de usuarios](#comandos-relativos-a-la-gesti-n-de-usuarios)
@@ -84,7 +88,7 @@
 - [Comandos criptografía](#comandos-criptograf-a)
   * [md5sum](#md5sum)
   * [sha256sum](#sha256sum)
-    + [Argumentos](#argumentos-1)
+    + [Argumentos](#argumentos)
     + [Sintaxis](#sintaxis)
     + [Quiere saber más](#quiere-saber-m-s)
 - [Grep](#grep)
@@ -99,6 +103,11 @@
 ## sudo
 
 Superuser do. Ejecuta los comandos posteriores como administrador. Hay que tener especial cuidado con este comando
+
+Identificarse como root.
+```console
+sudo -i
+```
 
 ### su
 
@@ -213,12 +222,19 @@ Muestra las últimas líneas de un fichero. Por defecto las 10 últimas.
 ```console
  tail fichero
 ```
+Para que el fichero se actualice para cada cambio podemos utilizar la opción -f (follow)
+```console
+ tail -f fichero
+```
+
+**+Info**
+[https://www.computerhope.com/unix/utail.htm](https://www.computerhope.com/unix/utail.htm)
 
 ## Comandos de navegación por el sistema de ficheros
 
 ### cd
 
-Cambia al directorio especificado
+Cambia al directorio especificado.
 
 ```console
  cd /directorio/subdirectorio/
@@ -231,12 +247,12 @@ Ir al directorio raíz
  cd /
 ```
 
-Cambiar subir un nivel en el árbol de directorios
+**Cambiar subir un nivel en el árbol de directorios**
 ```console
  cd ..
 ```
 
-Cambiar al directorio HOME (/home/nombredeusuario/)
+**Cambiar al directorio HOME (/home/nombredeusuario/)**
 ```console
  cd
 ```
@@ -245,7 +261,7 @@ o
  cd $HOME
 ```
 
-Volver al directorio anterior
+**Volver al directorio anterior.**
 Vuelve a la ruta anterior en la que nos encontrábamos
 
 ```console
@@ -275,7 +291,7 @@ Imprime en consola el directorio actual.
 
 ### tree
 Muestra el árbol de directorios desde el directorio donde se ejecuta.
-No viene por defecto instalado en Kali Linux
+No viene por defecto instalado en Kali Linux.
 
 Instalación
 ```console
@@ -299,19 +315,19 @@ Muestra información sobre el sistema operativo.
 ```
 
 ### shutdown
-
+Para apagar la máquina.
 ```console
  sudo shutdown -h now
 ```
 
 ### halt
-
+Alias del comando  sudo shutdown -h now
 ```console
  sudo halt
 ```
 
 ### reboot
-
+Reinicia la maquina.
 ```console
  sudo reboot now
 ```
@@ -378,7 +394,7 @@ Crea un fichero con el nombre proporcionado
 touch nombrefichero
 ```
 
-#### Argumentos
+**Opciones**  
 
 * -t: Modifica la fecha de creación a la fecha proporcionada
 
@@ -409,7 +425,7 @@ cat [OPCIONES] [ARCHIVO]...
  cat fichero
 ```
 
-Opciones
+**Opciones**  
 * **-A:** Mostrar todo.
 * **-b:** Omitir los números de línea para los espacios en blanco en el salida.
 * **-e:** Un carácter $ se mostrará al final de cada línea anterior a una nueva línea.
@@ -419,30 +435,30 @@ Opciones
 * **-T:** Muestra los caracteres de tabulación en el salida.
 * **-v:** Los caracteres no mostrados (con la excepción de tabuladores, nuevas líneas y saltos de página) se muestran. 
 
-Crear un fichero nuevo o sobreescribir un fichero existente.
+**Crear un fichero nuevo o sobrescribir un fichero existente.**
 ```console
  cat>fichero1.txt
 ```
 
-Añadir contenido a un fichero
+**Añadir contenido a un fichero.**
 ```console
  cat>>fichero1.txt
 ```
-Para concatenar varios ficheros
+**Para concatenar varios ficheros.**
 ```console
  cat>>fichero1.txt fichero2.txt
 ```
-Concatenar 2 ficheros y mostrarlos mediante less
+**Concatenar 2 ficheros y mostrarlos mediante less.**
 ```console
  cat>>fichero1.txt fichero2.txt | less
 ```
 
-Concatenar 2 ficheros y mostrarlos mediante less
+**Concatenar 2 ficheros y mostrarlos mediante less.**
 ```console
  cat fichero1.txt fichero2.txt | less
 ```
 
-Concatenar 2 ficheros y añadirlos a un tercero
+**Concatenar 2 ficheros y añadirlos a un tercero.**
 ```console
  cat fichero1.txt fichero2.txt >>fichero3.txt
 ```
@@ -478,29 +494,46 @@ Muestra las diferencias línea a línea entre dos ficheros.
 
 ## Comandos de búsqueda
 ### locate
+Localiza consultando bases de registros del sistema donde se encuentran los ficheros. Por tanto hay que actualizar dichas bases de datos.
+
++Info
+[https://www.howtoforge.com/linux-locate-command/](https://www.howtoforge.com/linux-locate-command/)
 
 ### find
 El comando Find busca los archivos y carpetas que concuerden con los parámetros de búsqueda, pudiendo realizar acciones sobre dichos comandos.
 
-**Argumentos**
+**Opciones**
 * **-iname**: Busca sin ser sensible a mayúsculas
 * **-maxdepth**: Busca hasta el nivel de profundidad máximo definido (Ex: _-maxdepth 3_)
 * **-type**: Busca ficheros o carpetas (Ex: _-type f)
 * **-mtime**: Especifica un rango temporal de la creación del fichero (Ex: _-mtime -1)
 
-Borrar ficheros que se ajusten a un patrón de búsqueda
+
+**Ejemplos:**
+
+**Borrar ficheros que se ajusten a un patrón de búsqueda.**
 ```console
  find . -maxdepth 1 -type f -iname "fichero?" -exec rm {} \;
 ```
+**Buscar todos los archivos que contengan office, descartando aquellos mensajes que presenten denied **(al no poder entrar en dichos directorios) Los mensajes que se mostraban en el ouput de error pasarlos a la terminal normal.
+```console
+ sudo find / -type f -iname “*office*” 2>&1 | grep -v denied 
+```
+**Buscar archivos modificados En el último minuto.  **
+```console
+sudo find / -type f -mmin 
+```
+-mtime -1 (busca archivos modificados en 24h)
+-mtime -3 (busca archivos modificados en 72h)
+
 
 ## Comandos relativos a aplicaciones
 
 ### which
-Da la ruta donde se encuentra el binario de una aplicación.
+Da la ruta donde se encuentra el binario de una aplicación.  
 ![info_which](https://user-images.githubusercontent.com/4384524/76329359-c0858080-62ec-11ea-8584-dff9e873aaa7.png)
 
 ### whereis
-
 Muestra donde se encuentra los ficheros referentes a una aplicación.
 
 ![info_whereis](https://user-images.githubusercontent.com/4384524/76329450-e1e66c80-62ec-11ea-87ad-3ce71f5a6b8c.png)
@@ -522,7 +555,7 @@ Actualiza los paquetes actualizables
 ```console
  sudo apt upgrade
 ```
-Para actualizar un paquete concreton ejecutar.
+**Para actualizar un paquete concreto, ejecutar:**
 
 ```console
  sudo apt upgrade paquete_aplicacion
@@ -550,18 +583,18 @@ Purga un paquete. Esto significa no solo borrar el paquete si no eliminar tambi�
 #### list
 Listar paquetes que cumplan con ciertos criterios.
 
-Listar todos los paquetes actualizables.
+**Listar todos los paquetes actualizables.**
 
 ```console
  sudo apt list --upgradable
 ```
 
-Listar los paquetes instalados.
+**Listar los paquetes instalados.**
 ```console
  sudo apt list --installed
 ```
 
-Comprobar si una aplicación esta instalado
+**Comprobar si una aplicación está instalada.**
 ```console
  sudo apt list --installed
 ```
@@ -578,7 +611,9 @@ Para más información
  chmod +rwx fichero
 ```
 
-
+```console
+ chmod 777 fichero
+```
 
 #### Permisos octales
 * 4-r (Read) - Permisos de lectura
@@ -599,38 +634,49 @@ Para más información
 | rwx  | 111 | 7  | lectura, escritura y ejecución |
 
 
-```console
 
-```
-
-drwx-w-r--
+#### +Info
+[https://desarrolloweb.com/articulos/tutorial-comando-chmod.html](https://desarrolloweb.com/articulos/tutorial-comando-chmod.html)
 
 ### chown
 
 Change Owner. Cambia el propietario de un fichero.
 
+```console
+ chown root fichero.txt
+```
+
 ## Comandos de rendimiento - gestión de procesos
 
 ### top
+
 ```console
  top
 ```
+![info_top](https://user-images.githubusercontent.com/4384524/76341981-17478600-62fe-11ea-936e-03ac43d74559.png)
+
+**Para finalizar pulsar (control +c)**
+Si se pulsa 1. Muestra información detallada para cada procesador.
+
 **IMPORTANTE Load Average**
+(0.45 0.17 0.12)  
+Ultimo minuto | Últimos 5 minutos | Últimos 15 minutos
 
-***
-
-(0.45 0.17 0.12)
-
-Ultimo minuto
-Últimos 5 minutos
-Últimos 15 minutos
+![info_top](https://user-images.githubusercontent.com/4384524/76341981-17478600-62fe-11ea-936e-03ac43d74559.png)
 
 ### ps
 
-Muestra información de los procesos activos
+Muestra información de los procesos activos.
 
 ```console
  ps -aux
+```
+![info_psaux](https://user-images.githubusercontent.com/4384524/76342360-c7b58a00-62fe-11ea-8d73-80138992b7a1.png)
+
+### Jobs
+Muestra los comandos ejecutándose en segundo plano.
+```console
+ Jobs -l
 ```
 
 ### kill
@@ -645,12 +691,28 @@ Para saber el id de un proceso realiza un ps -aux
  ps -aux
 ```
 
+### pstree
+Muestra el árbol de ejecución de procesos.
+
+```console
+ pstree
+```
+
+### crontab
+Programa que se encarga de ejecutar tareas periódicamente.
+**Herramienta fundamental para un administrador.**
+
+**+Info**
+[https://www.redeszone.net/2017/01/09/utilizar-cron-crontab-linux-programar-tareas/](https://www.redeszone.net/2017/01/09/utilizar-cron-crontab-linux-programar-tareas/)
+
+
 ## Comandos utilidades
 
 ### wc
+Word Count. Cuenta las apariciones. Usado en conjunción a otros comandos. La opción -l (lines) cuenta el número de líneas.
 
 ```console
- wc
+ wc -l
 ```
 
 ## Comandos relativos a la gestión de usuarios
@@ -669,7 +731,7 @@ who. Comando que muestra quien tiene abierta una sesión en la máquina.
 ```console
  w
 ```
-![info_who](https://user-images.githubusercontent.com/4384524/76323906-9b414400-62e5-11ea-9672-40272c0189cf.png)
+  ![info_who](https://user-images.githubusercontent.com/4384524/76323906-9b414400-62e5-11ea-9672-40272c0189cf.png)
 
 ### who
 
@@ -763,7 +825,7 @@ Muestra un informe detallado de las conexiones establecidas por la máquina. Esp
 ```console
  netstat
 ```
-![netstat_info](https://user-images.githubusercontent.com/4384524/76323375-ec9d0380-62e4-11ea-9557-8803f6d524e5.png)
+  ![netstat_info](https://user-images.githubusercontent.com/4384524/76323375-ec9d0380-62e4-11ea-9557-8803f6d524e5.png)
 
 ### wget
 Utilidad que descarga el contenido de la dirección proporcionada.
@@ -839,6 +901,22 @@ sha256sum [OPTION]... [FILE]…
 ## Gestión de terminales
 
 ### tellinit
+
+Cambia el RUNLEVEL del sistema
+
+**Salir del entorno gráfico**
+```console
+Sudo telinit 3 
+```
+
+**Arrancar entorno gráfico**
+```console
+Sudo telinit 35
+```
+
+**+Info**
+[https://www.computerhope.com/unix/telinit.htm](https://www.computerhope.com/unix/telinit.htm)
+
 
 ## Otros comandos
 
