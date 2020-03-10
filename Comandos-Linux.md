@@ -177,7 +177,7 @@ more [opciones] nombre_archivo
  more -c fichero.txt
 ```
 
-**Opciones:\n**
+**Opciones:**
 **-c:** Limpia la pantalla antes de mostrar el archivo.
 **-e:** Salir inmediatamente después de escribir la última línea del último archivo en la lista de argumentos.
 **-n:** Especifica cuántas líneas se muestran en la pantalla para un archivo dado.
@@ -195,7 +195,7 @@ less [opciones] nombre_de_archivo
  less -3 fichero1.txt
 ```
 
-Opciones:\n
+Opciones:
 
 * **-c:** Limpia la pantalla antes de mostrar.
 * **+n:** Inicia el archivo desde el número dado.
@@ -251,7 +251,6 @@ Vuelve a la ruta anterior en la que nos encontrábamos
 ```console
  cd -
 ```
-
 
 ### ls
 Lista los archivos y directorios contenidos en el directorio en el que se ejecuta el comando.
@@ -402,7 +401,7 @@ Ejemplo de creación de un enlace simbólico.
 ### cat
 Concatenar. El comando cat concatena archivos y los muestra en el salida estándar.
 
-Sintaxis\n
+Sintaxis
 
 cat [OPCIONES] [ARCHIVO]...
 
@@ -471,7 +470,7 @@ Muestra información de las estadísticas de un archivo.
 ![stats_info](https://user-images.githubusercontent.com/4384524/76252702-8911c800-6249-11ea-87ab-11d9624925b3.png)
 
 ### diff
-Muestra las diferencias entre dos ficheros.
+Muestra las diferencias línea a línea entre dos ficheros.
 
 ```console
  diff fichero1 fichero2
@@ -575,16 +574,40 @@ Para más información
 
 ### chmod
 
+```console
+ chmod +rwx fichero
+```
+
+
+
 #### Permisos octales
 * 4-r (Read) - Permisos de lectura
 * 2-w (Write) - Permisos de escritura
 * 1-x (eXecution) - Permisos de ejecución
 
+![permisos](https://user-images.githubusercontent.com/4384524/76332894-2f64d880-62f1-11ea-88d8-52d23228215d.jpg)
+
+| Permisos | Binario | Nº | Definición |
+| :---:   |     :---:  |   :---: |  :---: |
+| ---  | 000 | 0  | sin acceso |
+| --x  | 001 | 1  | ejecución |
+| -w-  | 010 | 2  | escritura |
+| -wx  | 011 | 3  | escritura y ejecución |
+| r--  | 100 | 4  | lectura |
+| r-x  | 101 | 5  | lectura y ejecución |
+| rw-  | 110 | 6  | lectura y escritura |
+| rwx  | 111 | 7  | lectura, escritura y ejecución |
+
+
 ```console
- find . -maxdepth 1 -type f -iname "fichero?" -exec rm {} \;
+
 ```
 
 drwx-w-r--
+
+### chown
+
+Change Owner. Cambia el propietario de un fichero.
 
 ## Comandos de rendimiento - gestión de procesos
 
