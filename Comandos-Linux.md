@@ -116,6 +116,14 @@ o
  cd $HOME
 ```
 
+Volver al directorio anterior
+Vuelve a la ruta anterior en la que nos encontrábamos
+
+```console
+ cd -
+```
+
+
 ### ls
 Lista los archivos y directorios contenidos en el directorio en el que se ejecuta el comando.
 
@@ -181,11 +189,12 @@ Muestra información sobre el sistema operativo.
 ```
 
 ### uptime
-Muestra
+Muestra información sobre el tiempo que la maquina lleva encendida. **También muestra información la carga de de los procesadores. (Load Average)**
 
 ```console
  sudo uptime
 ```
+![info_uptime](https://user-images.githubusercontent.com/4384524/76326018-510d9200-62e8-11ea-9c40-6b69ed25d7fc.png)
 
 ## Comandos de edición de ficheros y carpetas
 ### mv
@@ -196,11 +205,28 @@ Mueve un fichero de una localización a otra. También sirve para renombrar un f
 ```
 
 ### cp
+Copia los ficheros o directorios indicados en la ruta proporcionada.
+
+```console
+ cp ficheroacopiar /ruta/fichero/copiafichero
+```
 
 ### rm
+Remover o Borrar. Borra el fichero o directorio indicado.
+
+```console
+ rm fichero
+```
+
+Para borrar un directorio podemos hacerlo con el comando rm pero debemos indicar que lo haga recursivo (-r), lo que borrara todos los ficheros contenidos en el directorio y para evitar problemas de permisos forzar el borrado (-f).
+Si queremos que nos pregunte para cada fichero indicamos el modo info (-i).
+
+```console
+ rm /directorio/ -rf
+```
 
 ### mkdir
-Crea un directorio con el nombre proporcionado en la ruta especificada.
+Make Directory. Crea un directorio con el nombre proporcionado en la ruta especificada.
 
 ```console
  mkdir nombredirectorio
@@ -211,6 +237,8 @@ Crea un directorio con el nombre proporcionado en la ruta especificada.
 ```
 
 ### rmdir
+
+Remove directory. Borra un directorio.
 
 ```console
  rmdir nombredirectorio
@@ -243,8 +271,59 @@ Ejemplo de creación de un enlace simbólico.
 ## Comandos mostrar información
 
 ### cat
+Concatenar. El comando cat concatena archivos y los muestra en el salida estándar.
+
+Sintaxis\n
+
+cat [OPCIONES] [ARCHIVO]...
+
+```console
+ cat fichero
+```
+
+Opciones
+* **-A:** Mostrar todo.
+* **-b:** Omitir los números de línea para los espacios en blanco en el salida.
+* **-e:** Un carácter $ se mostrará al final de cada línea anterior a una nueva línea.
+* **-E:** Muestra un $ (símbolo del dólar) al final de cada línea.
+* **-n:** Numera todas las líneas en el salida.
+* **-s:** Si el salida tiene múltiples líneas vacías las sustituye con una única línea vacía.
+* **-T:** Muestra los caracteres de tabulación en el salida.
+* **-v:** Los caracteres no mostrados (con la excepción de tabuladores, nuevas líneas y saltos de página) se muestran. 
+
+Crear un fichero nuevo o sobreescribir un fichero existente.
+```console
+ cat>fichero1.txt
+```
+
+Añadir contenido a un fichero
+```console
+ cat>>fichero1.txt
+```
+Para concatenar varios ficheros
+```console
+ cat>>fichero1.txt fichero2.txt
+```
+Concatenar 2 ficheros y mostrarlos mediante less
+```console
+ cat>>fichero1.txt fichero2.txt | less
+```
+
+Concatenar 2 ficheros y mostrarlos mediante less
+```console
+ cat fichero1.txt fichero2.txt | less
+```
+
+Concatenar 2 ficheros y añadirlos a un tercero
+```console
+ cat fichero1.txt fichero2.txt >>fichero3.txt
+```
 
 ### tac
+
+```console
+ tac fichero
+```
 
 ### echo
 Muestra en terminal el objeto proporcionado, normalmente una variable.
