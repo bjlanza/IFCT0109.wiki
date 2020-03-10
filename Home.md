@@ -32,7 +32,7 @@ Bienvenidos al repositorio de recursos para el certificado de profesionalidad de
 **2.8.** Robustecimiento de sistemas.  
 **2.9.** Implantación y configuración de cortafuegos.  
  
-**3. MF0487_3:** Auditoría de seguridad informática (90 horas). 
+**3. MF0487_3:** Auditoría de seguridad informática (90 horas).  
 **3.1.** Criterios generales comúnmente aceptados sobre auditoría informática.  
 **3.2.** Aplicación de la normativa de protección de datos de carácter personal.  
 **3.3.** Análisis de riesgos de los sistemas de información.  
