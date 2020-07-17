@@ -7,8 +7,9 @@ https://hackmd.io/@LL/S1iQc2qEL
 ## Organismos Referencia
 [FIRST is the global Forum of Incident Response and Security Teams](https://www.first.org/)
 
-## Osint
+## OSINT - Open Source Intelligence
 [What's that site running? | Netcraft](https://sitereport.netcraft.com/) - Escanea una web y muestra información del dominio
+[Shodan - Buscador del Internet de las cosas](https://www.shodan.io/)
 
 ## Utilidades
 
