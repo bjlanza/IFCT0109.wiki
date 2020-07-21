@@ -4,6 +4,9 @@
 * Blog Hackmd con los enlaces diarios del certificado IFCT0190 (_Marzo 2020 - Focyl - Prof Alejandro_) - [bit.ly/seg-focyl](bit.ly/seg-focyl)
 https://hackmd.io/@LL/S1iQc2qEL
 
+## Awesome List
+[https://github.com/gerryguy311/CyberProfDevelopmentCovidResources](https://github.com/gerryguy311/CyberProfDevelopmentCovidResources) - Listado de Recursos liberados debido a la pandemia del Covid-19
+
 ## Legislación
 Compilación de la Legislación sobre ciberseguridad en España: [https://www.boe.es/legislacion/codigos/codigo.php?id=173&modo=2&nota=1](https://www.boe.es/legislacion/codigos/codigo.php?id=173&modo=2&nota=1)
 
