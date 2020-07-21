@@ -15,6 +15,10 @@ Compilación de la Legislación sobre ciberseguridad en España: [https://www.bo
 [What's that site running? | Netcraft](https://sitereport.netcraft.com/) - Escanea una web y muestra información del dominio
 [Shodan - Buscador del Internet de las cosas](https://www.shodan.io/)
 
+## Privacidad - FingerPrinting
+
+Am I Unique? [https://amiunique.org/](https://amiunique.org/) - Permite conocer el fingerprinting de nuestro navegador
+
 ## Utilidades
 
 ### Vulnerabilidades
