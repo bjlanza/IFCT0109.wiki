@@ -23,3 +23,7 @@ Am I Unique? [https://amiunique.org/](https://amiunique.org/) - Permite conocer 
 
 ### Vulnerabilidades
 [https://www.first.org/cvss/calculator/3.1](https://www.first.org/cvss/calculator/3.1)
+
+
+## Listado de Herramientas
+[https://www.sans.org/media/free/free-faculty-tools.pdf?msc=sans-free-lp](https://www.sans.org/media/free/free-faculty-tools.pdf?msc=sans-free-lp)
