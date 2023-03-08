@@ -7,6 +7,7 @@ Bienvenidos al repositorio de recursos para el certificado de profesionalidad de
 [Ficha (SEPE)](https://sede.sepe.gob.es/es/portaltrabaja/resources/pdf/fichasCertificados/IFCT0109_ficha.pdf)
 [Real Decreto describiendo el certificado](https://sede.sepe.gob.es/es/portaltrabaja/resources/pdf/normativaCertificados/RD628_2013.pdf)
 
+[Dossier Lanbide](https://apps.lanbide.euskadi.net/descargas/egailancas/certificados/catalogo/IFCT0109_FIC.pdf)  
 ## Duración horas del certificado
 * Duración horas totales certificado de profesionalidad 500 
 * Duración horas módulos formativos 420
